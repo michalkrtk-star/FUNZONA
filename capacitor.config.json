@@ -1,0 +1,12 @@
+{
+  "appId": "cz.funzona.demo",
+  "appName": "FUNZÓNA",
+  "webDir": "www",
+  "backgroundColor": "#0A0A0A",
+  "android": {
+    "allowMixedContent": false
+  },
+  "ios": {
+    "contentInset": "never"
+  }
+}
